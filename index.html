@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insight Times - Online Magazine</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f8f4f1;
+      color: #333;
+    }
+    header {
+      background-color: #800000;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+    nav {
+      background-color: #a0522d;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      background-color: white;
+      width: 85%;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #800000;
+      border-bottom: 2px solid #a0522d;
+      padding-bottom: 5px;
+    }
+    .article {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0;
+    }
+    .article:last-child {
+      border-bottom: none;
+    }
+    .article h3 {
+      color: #a0522d;
+    }
+    .article p {
+      line-height: 1.5;
+    }
+    .featured {
+      background-color: #f0e6e2;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    form input[type="submit"] {
+      background-color: #800000;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+    form input[type="submit"]:hover {
+      background-color: #a0522d;
+    }
+    footer {
+      background-color: #4b2e2b;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Insight Times</h1>
+    <p>Your Daily Dose of Knowledge & Inspiration</p>
+  </header>
+
+  <nav>
+    <a href="#featured">Featured</a>
+    <a href="#technology">Technology</a>
+    <a href="#health">Health</a>
+    <a href="#finance">Finance</a>
+    <a href="#subscribe">Subscribe</a>
+  </nav>
+
+  <section id="featured">
+    <h2>Featured Articles</h2>
+
+    <div class="featured">
+      <h3>The Future of Artificial Intelligence</h3>
+      <p>AI is revolutionizing industries from healthcare to finance. Explore how automation and machine learning are shaping the world.</p>
+    </div>
+
+    <div class="featured">
+      <h3>Climate Change: What Can We Do?</h3>
+      <p>With rising global temperatures, individuals and organizations are taking steps toward sustainability. Here’s how you can help.</p>
+    </div>
+  </section>
+
+  <section id="technology">
+    <h2>Technology</h2>
+
+    <div class="article">
+      <h3>5G Network: Faster Future Ahead</h3>
+      <p>5G connectivity is bringing ultra-fast internet speeds and new possibilities in smart devices, automation, and gaming.</p>
+    </div>
+
+    <div class="article">
+      <h3>Top Gadgets of 2025</h3>
+      <p>From foldable phones to smart glasses, discover the innovations that are redefining modern living.</p>
+    </div>
+  </section>
+
+  <section id="health">
+    <h2>Health & Wellness</h2>
+
+    <div class="article">
+      <h3>Healthy Living in a Busy World</h3>
+      <p>Learn practical ways to balance nutrition, exercise, and mental well-being in your daily routine.</p>
+    </div>
+
+    <div class="article">
+      <h3>Meditation: The Science of Calm</h3>
+      <p>Discover how mindfulness and meditation can improve focus, reduce stress, and enhance productivity.</p>
+    </div>
+  </section>
+
+  <section id="finance">
+    <h2>Finance & Business</h2>
+
+    <div class="article">
+      <h3>Smart Investments in 2025</h3>
+      <p>Understand the trends and sectors where you can make secure and high-return investments this year.</p>
+    </div>
+
+    <div class="article">
+      <h3>Entrepreneurship in the Digital Age</h3>
+      <p>Digital platforms are empowering small businesses. Learn how to grow your brand online effectively.</p>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <h2>Subscribe to Insight Times</h2>
+    <p>Get the latest updates and exclusive articles straight to your inbox.</p>
+
+    <form>
+      <label>Full Name:</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Email Address:</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Preferred Topics:</label>
+      <select>
+        <option>Technology</option>
+        <option>Health</option>
+        <option>Finance</option>
+        <option>All Categories</option>
+      </select>
+
+      <input type="submit" value="Subscribe Now">
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Insight Times | Stay Informed, Stay Inspired</p>
+  </footer>
+
+</body>
+</html>
